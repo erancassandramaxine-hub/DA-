@@ -2,6 +2,25 @@
 
 Two separate static websites are included. The original HCI paper is preserved.
 
+## Deploy only the gallery on Vercel
+
+Import https://github.com/erancassandramaxine-hub/DA- and select the `master` branch.
+Set **Root Directory** to `da-gallery` and **Framework Preset** to **Other**.
+The included `da-gallery/vercel.json` skips installation and building, and serves
+only `dist`. If entering the settings manually, leave **Build Command** and
+**Install Command** empty and set **Output Directory** to `dist`.
+
+The repository-root `vercel.json` also supports leaving **Root Directory** at
+the repository root: it serves only `da-gallery/dist`. Choose either root;
+the gallery does not need the portal, archives, or original paper to deploy.
+
+`da-gallery` is tracked as ordinary files so GitHub and Vercel can read its HTML,
+styles, scripts, fonts, and all 16 comparison images. It must not be committed
+as an embedded repository/submodule pointer. Its previous local Git history is
+preserved in the ignored `.local-repos/da-gallery.git` directory.
+
+## Local project and existing previews
+
 Website addresses:
 
 - Portal: https://da-portal-prototype-eran.jeward-3539.chatgpt.site
