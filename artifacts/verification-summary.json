@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "screens": 30,
+  "redesignedViewportCaptures": 60,
+  "originalViewportCaptures": 48,
+  "cachedOriginalCaptures": [
+    {
+      "id": "service-training",
+      "device": "mobile",
+      "method": "Saved official HTML collected 5 December 2026, rendered with official external assets after live navigation timed out"
+    },
+    {
+      "id": "article-slower-food-prices-temper-inflation-ease-burden-on-poor",
+      "device": "mobile",
+      "method": "Saved official HTML collected 5 December 2026, rendered with official external assets after live navigation timed out"
+    }
+  ],
+  "sourceRecords": 176,
+  "functional": {
+    "passed": 16,
+    "failed": 0
+  },
+  "axe": {
+    "sampledPageDeviceRuns": 13,
+    "ruleViolations": 0
+  },
+  "redesignedHorizontalOverflow": 0,
+  "redesignedBrokenImages": 0
+}

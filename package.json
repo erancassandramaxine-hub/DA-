@@ -1,0 +1,6 @@
+{
+  "name": "da-redesign-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"preview": "node preview.mjs", "test": "npm --prefix da-prototype test", "audit": "npm --prefix da-prototype run audit"}
+}
